@@ -1,6 +1,9 @@
 
 # Supermarket Sales Dashboard | Power BI
 
+<img width="1100" height="650" alt="image" src="https://github.com/user-attachments/assets/8b89affe-b20c-4e00-bc51-a603a8e09338" />
+
+
 ## 📌 Overview
 This Power BI dashboard provides actionable insights into supermarket sales, profit, and return orders. It uses the Superstore dataset and showcases advanced DAX calculations, interactive visuals, and dynamic KPIs.
 
